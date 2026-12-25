@@ -14,7 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- Updated UDL files of ModelCHECK for Creo Parametric 13.4.2.0.
+- Updated UDL files for Creo Parametric 13.4.2.0.
 
 ## [12.1.0] - 2026-09-24
 
